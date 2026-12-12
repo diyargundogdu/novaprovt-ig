@@ -1,8 +1,8 @@
 import json, os, sys, time, datetime as dt
 import requests
 
-TOKEN = os.environ["IG_TOKEN"]
-IG = os.environ["IG_USER_ID"]
+TOKEN = "".join(os.environ["IG_TOKEN"].split())
+IG = os.environ["IG_USER_ID"].strip()
 REPO = os.environ.get("GITHUB_REPOSITORY", "diyargundogdu/novaprovt-ig")
 BRANCH = os.environ.get("GITHUB_REF_NAME", "main")
 G = "https://graph.facebook.com"
