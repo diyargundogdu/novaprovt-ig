@@ -9,5 +9,41 @@
     "status": "published",
     "media_id": "18028674290921769",
     "published_at": "2026-12-13T12:37:16.951173+00:00"
+  },
+  {
+    "id": "b1",
+    "images": [
+      "posts/b1.jpg"
+    ],
+    "caption": "39% of developers would pick unlimited AI access over a 10% raise.\n\nThat is from BairesDev's Q4 2026 Dev Barometer, released December 1.\n\nSave this for later. Source: App Developer Magazine.\n\n#developers #ainews #technews",
+    "publish_at": "2026-12-13T13:05:00Z",
+    "status": "pending"
+  },
+  {
+    "id": "b2",
+    "images": [
+      "posts/b2.jpg"
+    ],
+    "caption": "Google DeepMind released Nano Banana 3, an image model that edits one object at a time.\n\nIt also splits images into layers. Released this week, per AI Tools Recap.\n\nSave this for later.\n\n#ainews #googledeepmind #technews",
+    "publish_at": "2026-12-13T15:05:00Z",
+    "status": "pending"
+  },
+  {
+    "id": "b3",
+    "images": [
+      "posts/b3.jpg"
+    ],
+    "caption": "Google expanded Search Console reporting for AI features.\n\nClicks, impressions and CTR for AI Overviews and AI Mode, with data from May 18, 2026. Source: MarketingProfs.\n\nSave this for later.\n\n#seo #ainews #technews",
+    "publish_at": "2026-12-13T17:05:00Z",
+    "status": "pending"
+  },
+  {
+    "id": "b4",
+    "images": [
+      "posts/b4.jpg"
+    ],
+    "caption": "Your idea. Built.\n\nWe build mobile apps, games, websites and automation. Comment \"idea\" and tell us what you want.\n\nnovaprovt.com\n\n#appdevelopment #webdevelopment #automation",
+    "publish_at": "2026-12-13T18:05:00Z",
+    "status": "pending"
   }
 ]
